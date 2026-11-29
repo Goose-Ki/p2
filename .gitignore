@@ -1,0 +1,5 @@
+# сгенерированные документы и кэши (воспроизводимо через docker compose)
+data/
+__pycache__/
+*.pyc
+.DS_Store
